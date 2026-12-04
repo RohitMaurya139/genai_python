@@ -1,0 +1,27 @@
+
+# LangChain
+langchain
+langchain-core
+
+# LLM Providers
+langchain-groq
+langchain-google-genai
+langchain-mistralai
+langchain-nvidia-ai-endpoints
+langchain-huggingface
+
+# Hugging Face
+huggingface-hub
+transformers
+sentence-transformers
+
+# Environment configuration
+python-dotenv
+
+# Data science
+numpy
+pandas
+
+# Development
+jupyter
+ipykernel
